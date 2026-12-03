@@ -4,7 +4,7 @@ def test_calc_addition():
     assert output == 6
 
 def test_calc_substraction():
-  # Fonction test du résultat de 2-4
+    # Fonction test du résultat de 2-4
     output = 2 - 4
     assert output == -2
 
@@ -14,6 +14,6 @@ def test_calc_multiply():
     assert output == 8
 
 def test_coucou():
-  # Fonction test si le résultat renvoie 'hello'
+    # Fonction test si le résultat renvoie 'hello'
     output = 'hello'
     assert output == 'hello'
